@@ -89,9 +89,13 @@ The framework highlights the importance of **performance predictability and budg
 
 ```text
 advertiser-retention-risk-framework/
-  data/
-    global_ads_performance_dataset.csv
-  analysis/
-    advertiser_retention_analysis.ipynb
-  report/
-    advertiser_retention_risk_report.pdf
+│
+├── data/
+│   └── global_ads_performance_dataset.csv
+│
+├── analysis/
+│   └── advertiser_retention_analysis.ipynb
+│
+├── report/
+│   └── advertiser_retention_risk_report.pdf
+```
