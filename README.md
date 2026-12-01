@@ -85,17 +85,8 @@ The framework highlights the importance of **performance predictability and budg
 
 ---
 
-## Project Structure
+## Decision summary
 
-```text
-advertiser-retention-risk-framework/
-│
-├── data/
-│   └── global_ads_performance_dataset.csv
-│
-├── analysis/
-│   └── advertiser_retention_analysis.ipynb
-│
-├── report/
-│   └── advertiser_retention_risk_report.pdf
-```
+Review TikTok Ads campaign variability first in this simulated dataset. With 60% weight on normalized ROAS volatility and 40% on spend volatility, scores are TikTok 0.656, Google 0.400 and Meta 0.237. TikTok leads Google by 0.256. At equal weights TikTok still leads (0.570 versus 0.500), and at 70% ROAS weight it leads 0.742 to 0.300. These comparisons use the normalized values saved in the notebook. Examine campaign and industry mix before acting. Validation against subsequent advertiser exits would be needed to estimate churn risk.
+
+[Analysis notebook](TikTok.ipynb)
